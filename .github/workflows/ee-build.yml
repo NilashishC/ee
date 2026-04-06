@@ -49,7 +49,7 @@ on:
       ee_image_name:
         description: "Container image name (defaults to repository name)"
         required: false
-        default: "scm"
+        default: "nc-ee"
         type: string
       registry_tls_verify:
         description: "Verify TLS certificates for container registries (true/false)"
